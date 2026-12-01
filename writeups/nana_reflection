@@ -1,0 +1,9 @@
+# Project 3 Reflection – Nana Ababio
+
+Our project changed from the original spec as we added revenue analytics, improved input validation, and added background guests to make testing easier. We also decided not to complete some stretch goals, like automated ride simulation and wait times, so we could focus on getting the main features working.
+
+My understanding of separation of concerns has changed since Week 10. I used to think it just meant splitting code into different classes. Now I understand that each class should have its own responsibility. Keeping the model and view separate helped when we added analytics because we could update ride information without changing how it was displayed. However, MVC sometimes made smaller changes take longer because we had to update multiple classes.
+
+Adding our D4 feature showed me why it is important to plan class responsibilities early. If I started over, I would make our system diagram and class responsibilities clearer from the beginning.
+
+Throughout the three projects, I learned to use GenAI for help with understanding code and writing tests. I also learned that its suggestions are not always correct, so I need to check them and make sure they work with our actual code.
